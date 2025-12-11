@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Evaluación de Madurez en IA - Integratel Perú</title>
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+
+<body>
+        <!-- 3D Background Container -->
+        <div id="canvas-container"></div>
+
+        <div class="container">
+                <div class="header">
+                        <h1>Evaluación de Madurez en IA</h1>
+                        <p>Modelo Realista Integratel | CoE de Inteligencia Artificial</p>
+                </div>
+
+                <!-- Start Screen -->
+                <div id="inicio-screen" class="glass-card">
+                        <h2 style="color: var(--color-neon-blue); margin-bottom: 20px; text-align: center;">Iniciar
+                                Evaluación</h2>
+                        <div class="form-group">
+                                <label>Nombre Completo</label>
+                                <input type="text" id="nombre" class="form-control" placeholder="Ej: Juan Pérez">
+                        </div>
+                        <div class="form-group">
+                                <label>Email Corporativo</label>
+                                <input type="email" id="email" class="form-control"
+                                        placeholder="Ej: juan@integratel.com.pe">
+                        </div>
+                        <div class="form-group">
+                                <label>Tu Rol</label>
+                                <select id="rol" class="form-control">
+                                        <option value="">-- Seleccione su Rol --</option>
+                                        <option value="Estrategia y Gobernanza">COE IA / PMO / Gestión Demanda</option>
+                                        <option value="Machine Learning">Data Scientist / ML Engineer / Gerencia BI
+                                        </option>
+                                        <option value="IA Generativa">Líder CoE IA / Especialista LLM</option>
+                                        <option value="Datos">Data Owner / CoE Analítica</option>
+                                        <option value="Seguridad">Líder Seguridad / CISO / Security Analyst</option>
+                                        <option value="Liderazgo">Director / Gerente C-Level / VP</option>
+                                        <option value="Talento Business User">PM / PO / Jefe de Negocio / Business
+                                                Analyst</option>
+                                        <option value="Talento Técnico">Líder Técnico / Arquitecto / Developer</option>
+                                </select>
+                        </div>
+                        <div style="text-align: center; margin-top: 40px;">
+                                <button class="btn" id="btn-iniciar">Despegar</button>
+                        </div>
+                </div>
+
+                <!-- Evaluation Screen -->
+                <div id="evaluacion-screen" class="hidden">
+                        <!-- Tower Indicator -->
+                        <div class="torre-container">
+                                <div class="nivel-block" id="n5">5</div>
+                                <div class="nivel-block" id="n4">4</div>
+                                <div class="nivel-block" id="n3">3</div>
+                                <div class="nivel-block" id="n2">2</div>
+                                <div class="nivel-block" id="n1">1</div>
+                        </div>
+
+                        <div class="glass-card">
+                                <div
+                                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                                        <div style="color: var(--color-neon-blue); font-weight: 800; letter-spacing: 1px;"
+                                                id="info-dimension">DIMENSIÓN</div>
+                                        <div style="color: rgba(255,255,255,0.6); font-size: 0.9rem;"
+                                                id="info-pregunta">NIVEL 1 | PREGUNTA 1/5</div>
+                                </div>
+
+                                <div class="pregunta-texto" id="texto-pregunta"
+                                        style="font-size: 1.5rem; font-weight: 600; margin-bottom: 30px; min-height: 80px;">
+                                        Cargando pregunta...
+                                </div>
+
+                                <div id="opciones">
+                                        <!-- Options injected by JS -->
+                                </div>
+
+                                <div style="text-align: center; margin-top: 40px;">
+                                        <button class="btn" id="btn-siguiente">Siguiente Nivel →</button>
+                                </div>
+                        </div>
+                </div>
+
+                <!-- Result Screen -->
+                <div id="resultado-screen" class="hidden glass-card" style="text-align: center; padding: 60px 40px;">
+                        <div style="font-size: 1.2rem; color: rgba(255,255,255,0.7); margin-bottom: 20px;">RESULTADO
+                                FINAL</div>
+                        <h2 style="color: var(--color-neon-green); font-size: 4rem; margin-bottom: 10px; text-shadow: 0 0 40px var(--color-neon-green);"
+                                id="res-nivel">NIVEL 3</h2>
+                        <h3 style="color: var(--color-text-main); font-size: 2rem; margin-bottom: 30px;"
+                                id="res-nombre">Juan Pérez</h3>
+                        <p style="font-size: 1.3rem; line-height: 1.8; max-width: 800px; margin: 0 auto 50px;"
+                                id="res-desc">
+                                Descripción del resultado...
+                        </p>
+                        <button class="btn" id="btn-reiniciar">Nueva Evaluación</button>
+                </div>
+        </div>
+
+        <!-- Libraries -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+        <!-- App Scripts -->
+        <script src="js/data.js?v=7"></script>
+        <script src="js/scene.js?v=7"></script>
+        <script src="js/app.js?v=7"></script>
+</body>
+
+</html>

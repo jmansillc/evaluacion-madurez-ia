@@ -1,0 +1,9 @@
+# Ignorar archivos de desarrollo
+validate_data.js
+randomize_options.js
+generate_docs.js
+*.log
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
